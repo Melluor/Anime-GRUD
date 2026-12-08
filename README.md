@@ -4,8 +4,7 @@ Sistema de **CRUD** (Create, Read, Update, Delete) em Python para guardar os ani
 
 ## Equipe
 
-- Melluor
-
+- Gabriel (Melluor)
 ---
 
 ## O que a equipe escolheu
